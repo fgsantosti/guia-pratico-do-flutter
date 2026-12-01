@@ -32,6 +32,9 @@ Guia em português para aprender Flutter, do primeiro "Olá Mundo" até a public
 10. [Recursos Avançados](src/chapter_10.md)
     - 10.1 [Firebase](src/chapter_10_firebase.md)
 
+### Inteligência Artificial
+11. [Aprendizagem de Máquina com Flutter](src/chapter_11.md)
+
 ### Apêndices
 - A. [Configuração do Ambiente](src/appendix_a.md)
 - B. [Dicas e Truques](src/appendix_b.md)

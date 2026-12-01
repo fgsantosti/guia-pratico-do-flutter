@@ -22,6 +22,7 @@ Bem-vindo ao **Guia Prático do Flutter**! Este livro foi pensado para levar voc
 | Gerenciamento de Estado | 4 e 5 | Provider e BLoC |
 | Dados e Qualidade | 6 a 8 | APIs, testes, SQLite e armazenamento local |
 | Indo para Produção | 9 e 10 | Publicação, splash screen, recursos avançados e Firebase |
+| Inteligência Artificial | 11 | Treinar um classificador de imagens e rodá-lo offline no app com TensorFlow Lite |
 | Apêndices | A a F | Ambiente, dicas, recursos, glossário, projetos e Dart essencial |
 
 > 💡 Nunca programou em Dart? Comece pelo [Apêndice F - Dart Essencial](./appendix_f.md).

@@ -30,6 +30,10 @@
 - [Recursos Avançados](./chapter_10.md)
     - [Firebase](./chapter_10_firebase.md)
 
+# Inteligência Artificial
+
+- [Aprendizagem de Máquina com Flutter](./chapter_11.md)
+
 # Apêndices
 
 - [A - Configuração do Ambiente](./appendix_a.md)

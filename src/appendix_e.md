@@ -24,6 +24,7 @@ Este apêndice reúne os aplicativos completos construídos ao longo do livro, c
 | Splash animada | [Seção 9.1](./chapter_9_splash.md) | Splash nativa e animada | `flutter_native_splash` |
 | Tema claro/escuro | [Capítulo 10](./chapter_10.md#-temas-e-modo-escuro) | `ThemeData`, Material 3, Provider | `provider` |
 | Tarefas na nuvem | [Seção 10.1](./chapter_10_firebase.md) | Login, Firestore em tempo real, regras | `firebase_auth`, `cloud_firestore` |
+| SmartVision (classificador de frutas) | [Capítulo 11](./chapter_11.md) | TensorFlow Lite, câmera/galeria, MVVM, inferência offline | `flutter_litert`, `image_picker`, `image`, `provider` |
 
 ## 🚀 Projetos para Praticar
 

@@ -114,7 +114,11 @@ Termos usados ao longo do livro, em ordem alfabética. Entre parênteses, o cap�
 
 ## M
 
+- **Machine Learning (aprendizagem de máquina)**: Área da IA em que o programa aprende padrões a partir de exemplos, em vez de seguir regras escritas à mão. (Cap. 11)
+
 - **Material Design**: Sistema de design do Google, seguido pelos widgets Material do Flutter. (Cap. 2)
+
+- **MVVM (Model-View-ViewModel)**: Arquitetura que separa a tela (View), o estado e as ações (ViewModel) e os dados (Model). (Cap. 11)
 
 - **Mock**: Objeto falso usado em testes para simular uma dependência real. (Cap. 7)
 
@@ -166,7 +170,11 @@ Termos usados ao longo do livro, em ordem alfabética. Entre parênteses, o cap�
 
 ## T
 
+- **TensorFlow Lite (LiteRT)**: Formato e runtime do Google para executar modelos de aprendizagem de máquina no próprio aparelho, sem internet. (Cap. 11)
+
 - **Tema (ThemeData)**: Configuração central de cores, fontes e estilos do app. (Cap. 10)
+
+- **Transfer learning**: Reaproveitar uma rede neural já treinada em outro problema, treinando apenas as camadas finais. (Cap. 11)
 
 - **Tween**: Define o valor inicial e final de uma animação. (Cap. 10)
 
